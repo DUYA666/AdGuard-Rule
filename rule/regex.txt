@@ -1,4 +1,4 @@
-# Update time: 2026-12-03 21:58:24
+# Update time: 2026-12-04 19:49:00
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -204,6 +204,7 @@ advertisers.js|
 ||w*.*skwai.com^
 ||ads*.dfiles.ru^
 ||stun.*.kugou.com^
+||ysdm*.ys137.com.cn^
 ||qn-*pcdn.cdn.huya.com^
 ||zazgiyoh*.world^
 ||collector-*.us.tvsquared.com^
@@ -296,6 +297,7 @@ advertisers.js|
 ||aj1*.xyz^
 ||chat*-ce.chatdealer.jp^
 ||util-*.simply-hentai.com^
+||ya*.dwstatic.com^
 ||collector-*.px-cloud.net^
 ||d*.xinshipu.com^
 ||bjsvp*.space^
@@ -528,7 +530,6 @@ analytics-*.aasaam.com
 ||hw-sh-pcdn-*.biliapi.net^
 ||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi^
 ||faro-collector-prod-*.grafana.net^
-||ysdm*.ys137.com.cn^
 ||sgtm.fashionunited.
 ||api-*.hismarttv.com^
 ||partner.superbahisaffiliates*.com^
@@ -720,7 +721,6 @@ analytics-*.aasaam.com
 |a.klaviyo.com^
 ||ad.*.doubleclick.net^
 ||analytics*.carambo.la^
-||ya*.dwstatic.com^
 ||thegreatesthits.
 ||geoloc*.9cd47096ab1495d8d3b18667f6a52b9c.com^
 ||sgtm.wimdu.
